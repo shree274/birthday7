@@ -59,7 +59,15 @@ if (song) {
     { once: true }
   );
 }
+const img = document.querySelector(".lydia-dp");
 
+img.onerror = function () {
+    console.log("Image not found:", img.src);
+};
+
+img.onload = function () {
+    console.log("Image loaded successfully!");
+};
 
 // ==========================================
 // 3. BIRTHDAY ANIMATION TIMELINE
